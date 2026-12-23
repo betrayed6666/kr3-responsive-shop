@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Книжный магазин — Полка</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link rel="stylesheet" href="css/responsive.css" />
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Перейти к содержанию</a>
+    <header>
+      <div class="site-header">
+        <a class="site-header__logo" href="index.html">
+          <svg aria-hidden="true" width="36" height="32" viewBox="0 0 36 32">
+            <path fill="currentColor" d="M1 4Q10 3 16 9V31Q10 25 1 26ZM35 4Q26 3 20 9V31Q26 25 35 26Z" />
+            <path fill="#cb5636" d="M23 1H30V16L26.5 13L23 16Z" />
+          </svg>
+          Полка
+        </a>
+
+        <button class="menu" aria-controls="navigation" aria-expanded="false" type="button">
+          Меню
+          <span aria-hidden="true">☰</span>
+        </button>
+        <nav id="navigation" class="site-nav" aria-label="Основная навигация">
+          <ul class="site-nav__list">
+            <li>
+              <a class="site-nav__link site-nav__link--current" aria-current="page" href="index.html">
+                Главная
+              </a>
+            </li>
+            <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+            <li><a class="site-nav__link" href="popular.html">Популярное</a></li>
+            <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+            <li><a class="site-nav__link" href="order.html">Заявка</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="hero">
+        <div>
+          <p class="kicker">Независимый книжный магазин</p>
+          <h1>
+            Что почитать
+            <br />
+            <em>сегодня?</em>
+          </h1>
+          <p>От загадок старого Лондона до далёких планет. Выберите книгу для следующего вечера.</p>
+          <a class="button" href="catalog.html">
+            Открыть каталог
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <div class="art">
+          <div class="fan">
+            <a href="product-7.html">
+              <img
+                src="images/19.jpg"
+                srcset="images/19-small.jpg 250w, images/19.jpg 415w"
+                sizes="(min-width: 1024px) 194px, (min-width: 768px) 150px, 30vw"
+                width="415"
+                height="664"
+                alt="Обложка книги «Цветы для Элджернона»"
+              />
+            </a>
+            <a href="product-6.html">
+              <img
+                src="images/7.jpg"
+                srcset="images/7-small.jpg 250w, images/7.jpg 415w"
+                sizes="(min-width: 1024px) 194px, (min-width: 768px) 150px, 30vw"
+                width="415"
+                height="658"
+                alt="Обложка книги «Великий Гэтсби»"
+              />
+            </a>
+            <a href="product-5.html">
+              <img
+                src="images/2.jpg"
+                srcset="images/2-small.jpg 250w, images/2.jpg 415w"
+                sizes="(min-width: 1024px) 194px, (min-width: 768px) 150px, 30vw"
+                width="415"
+                height="633"
+                alt="Обложка книги «Дюна»"
+              />
+            </a>
+          </div>
+          <span aria-hidden="true">✦</span>
+        </div>
+      </section>
+      <section class="section" id="popular">
+        <div class="line">
+          <h2>Популярные книги</h2>
+          <a href="popular.html">Все хиты →</a>
+        </div>
+        <div class="products-grid">
+          <article
+            class="product-card"
+            id="product-1"
+            data-genre="classic"
+            data-price="549"
+            data-cover="Мягкий"
+          >
+            <a class="product-card__image classic" href="product.html">
+              <img
+                src="images/8.jpg"
+                srcset="images/8-small.jpg 250w, images/8.jpg 415w"
+                sizes="(min-width: 768px) 160px, 140px"
+                width="415"
+                height="587"
+                alt="Обложка книги «1984»"
+                loading="lazy"
+              />
+            </a>
+            <div class="meta">
+              <span>Классика</span>
+              <span class="score" data-rating="1" data-total="10">★ 5.0</span>
+            </div>
+            <h3 class="product-card__title"><a href="product.html">1984</a></h3>
+            <p class="by">Джордж Оруэлл</p>
+            <div class="product-card__action">
+              <strong>549 ₽</strong>
+              <a href="product.html" aria-label="Подробнее о книге «1984»">Подробнее</a>
+            </div>
+            <button
+              class="button"
+              type="button"
+              data-product="1"
+              aria-haspopup="dialog"
+              aria-label="Оставить заявку на книгу «1984»"
+            >
+              Оставить заявку
+            </button>
+          </article>
+          <article
+            class="product-card"
+            id="product-2"
+            data-genre="fiction"
+            data-price="689"
+            data-cover="Твёрдый"
+          >
+            <a class="product-card__image fiction" href="product-2.html">
+              <img
+                src="images/11.jpg"
+                srcset="images/11-small.jpg 250w, images/11.jpg 415w"
+                sizes="(min-width: 768px) 160px, 140px"
+                width="415"
+                height="589"
+                alt="Обложка книги «Пикник на обочине»"
+                loading="lazy"
+              />
+            </a>
+            <div class="meta">
+              <span>Фантастика</span>
+              <span class="score" data-rating="2" data-total="9">★ 4.5</span>
+            </div>
+            <h3 class="product-card__title"><a href="product-2.html">Пикник на обочине</a></h3>
+            <p class="by">Аркадий и Борис Стругацкие</p>
+            <div class="product-card__action">
+              <strong>689 ₽</strong>
+              <a href="product-2.html" aria-label="Подробнее о книге «Пикник на обочине»">Подробнее</a>
+            </div>
+            <button
+              class="button"
+              type="button"
+              data-product="2"
+              aria-haspopup="dialog"
+              aria-label="Оставить заявку на книгу «Пикник на обочине»"
+            >
+              Оставить заявку
+            </button>
+          </article>
+          <article
+            class="product-card"
+            id="product-3"
+            data-genre="science"
+            data-price="999"
+            data-cover="Твёрдый"
+          >
+            <a class="product-card__image science" href="product-3.html">
+              <img
+                src="images/22.jpg"
+                srcset="images/22-small.jpg 250w, images/22.jpg 415w"
+                sizes="(min-width: 768px) 160px, 140px"
+                width="415"
+                height="600"
+                alt="Обложка книги «Атомные привычки»"
+                loading="lazy"
+              />
+            </a>
+            <div class="meta">
+              <span>Нон-фикшн</span>
+              <span class="score" data-rating="3" data-total="9">★ 4.5</span>
+            </div>
+            <h3 class="product-card__title"><a href="product-3.html">Атомные привычки</a></h3>
+            <p class="by">Джеймс Клир</p>
+            <div class="product-card__action">
+              <strong>999 ₽</strong>
+              <a href="product-3.html" aria-label="Подробнее о книге «Атомные привычки»">Подробнее</a>
+            </div>
+            <button
+              class="button"
+              type="button"
+              data-product="3"
+              aria-haspopup="dialog"
+              aria-label="Оставить заявку на книгу «Атомные привычки»"
+            >
+              Оставить заявку
+            </button>
+          </article>
+          <article
+            class="product-card"
+            id="product-4"
+            data-genre="detective"
+            data-price="479"
+            data-cover="Мягкий"
+          >
+            <a class="product-card__image detective" href="product-4.html">
+              <img
+                src="images/12.jpg"
+                srcset="images/12-small.jpg 250w, images/12.jpg 415w"
+                sizes="(min-width: 768px) 160px, 140px"
+                width="415"
+                height="587"
+                alt="Обложка книги «Собака Баскервилей»"
+                loading="lazy"
+              />
+            </a>
+            <div class="meta">
+              <span>Детективы</span>
+              <span class="score" data-rating="4" data-total="10">★ 5.0</span>
+            </div>
+            <h3 class="product-card__title"><a href="product-4.html">Собака Баскервилей</a></h3>
+            <p class="by">Артур Конан Дойл</p>
+            <div class="product-card__action">
+              <strong>479 ₽</strong>
+              <a href="product-4.html" aria-label="Подробнее о книге «Собака Баскервилей»">Подробнее</a>
+            </div>
+            <button
+              class="button"
+              type="button"
+              data-product="4"
+              aria-haspopup="dialog"
+              aria-label="Оставить заявку на книгу «Собака Баскервилей»"
+            >
+              Оставить заявку
+            </button>
+          </article>
+        </div>
+      </section>
+      <section class="section" id="advantages">
+        <h2>Почему «Полка»</h2>
+        <ul class="advantages-list">
+          <li>
+            <strong>Четыре жанра</strong>
+            От классики до нон-фикшна.
+          </li>
+          <li>
+            <strong>Выбор по отзывам</strong>
+            Оценки и впечатления читателей.
+          </li>
+          <li>
+            <strong>Заявка без регистрации</strong>
+            Книгу не придётся искать дважды.
+          </li>
+        </ul>
+      </section>
+      <section class="section" id="faq">
+        <h2>Часто задаваемые вопросы</h2>
+        <details>
+          <summary>Как найти книгу?</summary>
+          <p>
+            В каталоге введите фамилию автора или часть названия. Выберите жанр, переплёт и предельную цену.
+          </p>
+        </details>
+        <details>
+          <summary>Как оставить заявку?</summary>
+          <p>
+            Нажмите «Оставить заявку» под обложкой или перейдите на страницу заявки. Выбранная книга
+            подставится автоматически.
+          </p>
+        </details>
+        <details>
+          <summary>Нужно ли оплачивать заказ?</summary>
+          <p>Нет, это учебный проект. Заявка проверяется в браузере без передачи данных и оплаты.</p>
+        </details>
+        <details>
+          <summary>Где сохраняются отзывы?</summary>
+          <p>
+            Новые отзывы и оценки хранятся только в вашем браузере. В карточках уже есть демонстрационные
+            отзывы.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer id="contacts">
+      <div class="bottom">
+        <strong>Полка · 2026</strong>
+        <a href="index.html#advantages">Преимущества</a>
+        <a href="index.html#faq">Частые вопросы</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="#main">Наверх ↑</a>
+      </div>
+    </footer>
+    <dialog class="order-dialog" id="order-dialog" aria-labelledby="order-title">
+      <h2 id="order-title">Оформление заявки</h2>
+      <form class="order-form" id="order-form" action="#" method="post" novalidate>
+        <p class="wide note">
+          Поля со звёздочкой обязательны. Это учебная форма, используйте вымышленные данные.
+        </p>
+        <input type="hidden" name="source" value="popular-products" />
+        <div class="field wide">
+          <label for="order-product">Книга *</label>
+          <select class="order-form__control" id="order-product" name="product" required>
+            <option value="">Выберите книгу</option>
+            <option value="1">1984 — 549 ₽</option>
+            <option value="2">Пикник на обочине — 689 ₽</option>
+            <option value="3">Атомные привычки — 999 ₽</option>
+            <option value="4">Собака Баскервилей — 479 ₽</option>
+            <option value="5">Дюна — 1 290 ₽</option>
+            <option value="6">Великий Гэтсби — 590 ₽</option>
+            <option value="7">Цветы для Элджернона — 799 ₽</option>
+            <option value="8">Убийство в Восточном экспрессе — 759 ₽</option>
+            <option value="9">Мастер и Маргарита — 650 ₽</option>
+            <option value="10">Краткая история времени — 899 ₽</option>
+            <option value="11">Гордость и предубеждение — 620 ₽</option>
+            <option value="12">Солярис — 710 ₽</option>
+            <option value="13">Лунный камень — 830 ₽</option>
+            <option value="14">Sapiens. Краткая история человечества — 1 190 ₽</option>
+            <option value="15">Знак четырёх — 420 ₽</option>
+            <option value="16">Думай медленно… Решай быстро — 1 050 ₽</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="order-name">Имя *</label>
+          <input
+            class="order-form__control"
+            id="order-name"
+            name="name"
+            type="text"
+            autocomplete="name"
+            placeholder="Иван"
+            minlength="2"
+            required
+          />
+        </div>
+        <div class="field">
+          <label for="order-email">Электронная почта *</label>
+          <input
+            class="order-form__control"
+            id="order-email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            placeholder="example@mail.ru"
+            required
+          />
+        </div>
+        <div class="field">
+          <label for="order-phone">Телефон *</label>
+          <input
+            class="order-form__control"
+            id="order-phone"
+            name="phone"
+            type="tel"
+            aria-describedby="hint"
+            autocomplete="tel"
+            placeholder="+7 (900) 000-00-00"
+            pattern="\+7 \([0-9]{3}\) [0-9]{3}-[0-9]{2}-[0-9]{2}"
+            title="Формат: +7 (900) 000-00-00"
+            required
+          />
+          <small id="hint">Формат +7 (900) 000-00-00</small>
+        </div>
+        <div class="field">
+          <label for="order-date">Желаемая дата</label>
+          <input class="order-form__control" id="order-date" name="date" type="date" />
+        </div>
+        <div class="field wide">
+          <label for="order-comment">Комментарий</label>
+          <textarea
+            class="order-form__control"
+            id="order-comment"
+            name="comment"
+            rows="3"
+            maxlength="500"
+          ></textarea>
+        </div>
+        <div class="order-form__consent wide">
+          <input id="order-consent" name="consent" type="checkbox" required />
+          <label for="order-consent">Согласен на обработку данных *</label>
+        </div>
+        <button class="button" type="submit">Отправить</button>
+      </form>
+      <p class="order-form__success" id="success-message" tabindex="-1" role="status" hidden>
+        Форма заполнена верно. Это демонстрация, данные не отправлены.
+      </p>
+      <button class="order-dialog__close" type="button" aria-label="Закрыть окно заявки">×</button>
+    </dialog>
+  </body>
+</html>

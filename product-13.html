@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Лунный камень — Полка</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Перейти к содержанию</a>
+    <header>
+      <div class="site-header">
+        <a class="site-header__logo" href="index.html">
+          <svg aria-hidden="true" width="36" height="32" viewBox="0 0 36 32">
+            <path fill="currentColor" d="M1 4Q10 3 16 9V31Q10 25 1 26ZM35 4Q26 3 20 9V31Q26 25 35 26Z" />
+            <path fill="#cb5636" d="M23 1H30V16L26.5 13L23 16Z" />
+          </svg>
+          Полка
+        </a>
+
+        <button class="menu" aria-controls="navigation" aria-expanded="false" type="button">
+          Меню
+          <span aria-hidden="true">☰</span>
+        </button>
+        <nav id="navigation" class="site-nav" aria-label="Основная навигация">
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link" href="index.html">Главная</a></li>
+            <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+            <li><a class="site-nav__link" href="popular.html">Популярное</a></li>
+            <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+            <li><a class="site-nav__link" href="order.html">Заявка</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a>
+        /
+        <a href="catalog.html">Каталог</a>
+        /
+        <span aria-current="page">Лунный камень</span>
+      </nav>
+      <article class="section detail">
+        <div class="jacket detective">
+          <img
+            src="images/25.jpg"
+            srcset="images/25-small.jpg 250w, images/25.jpg 415w"
+            sizes="(min-width: 768px) 290px, 190px"
+            width="415"
+            height="649"
+            alt="Обложка книги «Лунный камень»"
+          />
+        </div>
+        <div>
+          <div class="line">
+            <a href="detective.html">Детективы</a>
+            <a href="#reviews" data-rating="13" data-total="8">Отзывы</a>
+          </div>
+          <h1>Лунный камень</h1>
+          <p class="author">Уилки Коллинз</p>
+          <p>
+            В день совершеннолетия Рэйчел получает жёлтый алмаз, а ночью драгоценность исчезает. Свидетели по
+            очереди рассказывают свою версию событий. Каждое свидетельство меняет смысл уже знакомых деталей.
+          </p>
+          <p>
+            Твёрдый переплёт ·
+            <strong>830 ₽</strong>
+          </p>
+          <a class="button" href="order.html?product=13">Оставить заявку</a>
+        </div>
+      </article>
+      <section class="section">
+        <h2>Характеристики и цены</h2>
+        <div class="table-wrapper">
+          <table class="product-table">
+            <caption>Сравнение книг в разделе «Детективы»</caption>
+            <thead>
+              <tr>
+                <th scope="col">Книга</th>
+                <th scope="col">Первая публикация</th>
+                <th scope="col">Переплёт</th>
+                <th scope="col">Цена</th>
+                <th scope="col">Заявка</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><a href="product-13.html">Лунный камень</a></th>
+                <td>1868</td>
+                <td>Твёрдый</td>
+                <td>830 ₽</td>
+                <td>
+                  <a href="order.html?product=13" aria-label="Выбрать книгу «Лунный камень»">Выбрать</a>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="product-4.html">Собака Баскервилей</a></th>
+                <td>1902</td>
+                <td>Мягкий</td>
+                <td>479 ₽</td>
+                <td>
+                  <a href="order.html?product=4" aria-label="Выбрать книгу «Собака Баскервилей»">Выбрать</a>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="product-8.html">Убийство в Восточном экспрессе</a></th>
+                <td>1934</td>
+                <td>Мягкий</td>
+                <td>759 ₽</td>
+                <td>
+                  <a
+                    href="order.html?product=8"
+                    aria-label="Выбрать книгу «Убийство в Восточном экспрессе»"
+                  >
+                    Выбрать
+                  </a>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="product-15.html">Знак четырёх</a></th>
+                <td>1890</td>
+                <td>Мягкий</td>
+                <td>420 ₽</td>
+                <td>
+                  <a href="order.html?product=15" aria-label="Выбрать книгу «Знак четырёх»">Выбрать</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="compare" aria-label="Сравнение книг">
+          <li>
+            <a href="product-13.html">Лунный камень</a>
+            <dl>
+              <dt>Первая публикация</dt>
+              <dd>1868</dd>
+              <dt>Переплёт</dt>
+              <dd>Твёрдый</dd>
+              <dt>Цена</dt>
+              <dd>830 ₽</dd>
+            </dl>
+            <a href="order.html?product=13" aria-label="Выбрать книгу «Лунный камень»">Выбрать</a>
+          </li>
+          <li>
+            <a href="product-4.html">Собака Баскервилей</a>
+            <dl>
+              <dt>Первая публикация</dt>
+              <dd>1902</dd>
+              <dt>Переплёт</dt>
+              <dd>Мягкий</dd>
+              <dt>Цена</dt>
+              <dd>479 ₽</dd>
+            </dl>
+            <a href="order.html?product=4" aria-label="Выбрать книгу «Собака Баскервилей»">Выбрать</a>
+          </li>
+          <li>
+            <a href="product-8.html">Убийство в Восточном экспрессе</a>
+            <dl>
+              <dt>Первая публикация</dt>
+              <dd>1934</dd>
+              <dt>Переплёт</dt>
+              <dd>Мягкий</dd>
+              <dt>Цена</dt>
+              <dd>759 ₽</dd>
+            </dl>
+            <a href="order.html?product=8" aria-label="Выбрать книгу «Убийство в Восточном экспрессе»">
+              Выбрать
+            </a>
+          </li>
+          <li>
+            <a href="product-15.html">Знак четырёх</a>
+            <dl>
+              <dt>Первая публикация</dt>
+              <dd>1890</dd>
+              <dt>Переплёт</dt>
+              <dd>Мягкий</dd>
+              <dt>Цена</dt>
+              <dd>420 ₽</dd>
+            </dl>
+            <a href="order.html?product=15" aria-label="Выбрать книгу «Знак четырёх»">Выбрать</a>
+          </li>
+        </ul>
+      </section>
+      <section class="section" id="reviews">
+        <h2>Отзывы читателей</h2>
+        <div class="reviews">
+          <div id="review-list" aria-live="polite">
+            <article>
+              <h3>Ольга · 5 из 5</h3>
+              <p>Дворецкий оказался моим любимым рассказчиком.</p>
+            </article>
+            <article>
+              <h3>Саша · 3 из 5</h3>
+              <p>Начало неспешное, но смена рассказчиков увлекает.</p>
+            </article>
+          </div>
+          <form id="review" data-id="13">
+            <h3>Оставить отзыв</h3>
+            <label for="reader">Имя</label>
+            <input id="reader" name="reader" required maxlength="45" pattern=".*\S.*" />
+            <label for="rating">Оценка</label>
+            <select id="rating" name="rating" required>
+              <option value="">Выберите оценку</option>
+              <option value="5">5 из 5</option>
+              <option value="4">4 из 5</option>
+              <option value="3">3 из 5</option>
+              <option value="2">2 из 5</option>
+              <option value="1">1 из 5</option>
+            </select>
+            <label for="review-text">Отзыв</label>
+            <textarea id="review-text" name="review" required maxlength="800"></textarea>
+            <button class="button">Добавить отзыв</button>
+            <small>Отзывы сохраняются в этом браузере.</small>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer id="contacts">
+      <div class="bottom">
+        <strong>Полка · 2026</strong>
+        <a href="index.html#advantages">Преимущества</a>
+        <a href="index.html#faq">Частые вопросы</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="#main">Наверх ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>

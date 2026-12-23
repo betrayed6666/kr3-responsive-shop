@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Пикник на обочине — Полка</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Перейти к содержанию</a>
+    <header>
+      <div class="site-header">
+        <a class="site-header__logo" href="index.html">
+          <svg aria-hidden="true" width="36" height="32" viewBox="0 0 36 32">
+            <path fill="currentColor" d="M1 4Q10 3 16 9V31Q10 25 1 26ZM35 4Q26 3 20 9V31Q26 25 35 26Z" />
+            <path fill="#cb5636" d="M23 1H30V16L26.5 13L23 16Z" />
+          </svg>
+          Полка
+        </a>
+
+        <button class="menu" aria-controls="navigation" aria-expanded="false" type="button">
+          Меню
+          <span aria-hidden="true">☰</span>
+        </button>
+        <nav id="navigation" class="site-nav" aria-label="Основная навигация">
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link" href="index.html">Главная</a></li>
+            <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+            <li><a class="site-nav__link" href="popular.html">Популярное</a></li>
+            <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+            <li><a class="site-nav__link" href="order.html">Заявка</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a>
+        /
+        <a href="catalog.html">Каталог</a>
+        /
+        <span aria-current="page">Пикник на обочине</span>
+      </nav>
+      <article class="section detail">
+        <div class="jacket fiction">
+          <img
+            src="images/11.jpg"
+            srcset="images/11-small.jpg 250w, images/11.jpg 415w"
+            sizes="(min-width: 768px) 290px, 190px"
+            width="415"
+            height="589"
+            alt="Обложка книги «Пикник на обочине»"
+          />
+        </div>
+        <div>
+          <div class="line">
+            <a href="fiction.html">Фантастика</a>
+            <a href="#reviews" data-rating="2" data-total="9">Отзывы</a>
+          </div>
+          <h1>Пикник на обочине</h1>
+          <p class="author">Аркадий и Борис Стругацкие</p>
+          <p>
+            После визита пришельцев на Земле остались Зоны с необъяснимыми свойствами. Сталкер Рэдрик Шухарт
+            выносит оттуда предметы, назначение которых людям неизвестно. Однажды ему предстоит решить, чего
+            на самом деле стоит исполнение желания.
+          </p>
+          <p>
+            Твёрдый переплёт ·
+            <strong>689 ₽</strong>
+          </p>
+          <a class="button" href="order.html?product=2">Оставить заявку</a>
+        </div>
+      </article>
+      <section class="section">
+        <h2>Характеристики и цены</h2>
+        <div class="table-wrapper">
+          <table class="product-table">
+            <caption>Сравнение книг в разделе «Фантастика»</caption>
+            <thead>
+              <tr>
+                <th scope="col">Книга</th>
+                <th scope="col">Первая публикация</th>
+                <th scope="col">Переплёт</th>
+                <th scope="col">Цена</th>
+                <th scope="col">Заявка</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><a href="product-2.html">Пикник на обочине</a></th>
+                <td>1972</td>
+                <td>Твёрдый</td>
+                <td>689 ₽</td>
+                <td>
+                  <a href="order.html?product=2" aria-label="Выбрать книгу «Пикник на обочине»">Выбрать</a>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="product-5.html">Дюна</a></th>
+                <td>1965</td>
+                <td>Твёрдый</td>
+                <td>1 290 ₽</td>
+                <td><a href="order.html?product=5" aria-label="Выбрать книгу «Дюна»">Выбрать</a></td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="product-7.html">Цветы для Элджернона</a></th>
+                <td>1966</td>
+                <td>Твёрдый</td>
+                <td>799 ₽</td>
+                <td>
+                  <a href="order.html?product=7" aria-label="Выбрать книгу «Цветы для Элджернона»">
+                    Выбрать
+                  </a>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="product-12.html">Солярис</a></th>
+                <td>1961</td>
+                <td>Мягкий</td>
+                <td>710 ₽</td>
+                <td><a href="order.html?product=12" aria-label="Выбрать книгу «Солярис»">Выбрать</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="compare" aria-label="Сравнение книг">
+          <li>
+            <a href="product-2.html">Пикник на обочине</a>
+            <dl>
+              <dt>Первая публикация</dt>
+              <dd>1972</dd>
+              <dt>Переплёт</dt>
+              <dd>Твёрдый</dd>
+              <dt>Цена</dt>
+              <dd>689 ₽</dd>
+            </dl>
+            <a href="order.html?product=2" aria-label="Выбрать книгу «Пикник на обочине»">Выбрать</a>
+          </li>
+          <li>
+            <a href="product-5.html">Дюна</a>
+            <dl>
+              <dt>Первая публикация</dt>
+              <dd>1965</dd>
+              <dt>Переплёт</dt>
+              <dd>Твёрдый</dd>
+              <dt>Цена</dt>
+              <dd>1 290 ₽</dd>
+            </dl>
+            <a href="order.html?product=5" aria-label="Выбрать книгу «Дюна»">Выбрать</a>
+          </li>
+          <li>
+            <a href="product-7.html">Цветы для Элджернона</a>
+            <dl>
+              <dt>Первая публикация</dt>
+              <dd>1966</dd>
+              <dt>Переплёт</dt>
+              <dd>Твёрдый</dd>
+              <dt>Цена</dt>
+              <dd>799 ₽</dd>
+            </dl>
+            <a href="order.html?product=7" aria-label="Выбрать книгу «Цветы для Элджернона»">Выбрать</a>
+          </li>
+          <li>
+            <a href="product-12.html">Солярис</a>
+            <dl>
+              <dt>Первая публикация</dt>
+              <dd>1961</dd>
+              <dt>Переплёт</dt>
+              <dd>Мягкий</dd>
+              <dt>Цена</dt>
+              <dd>710 ₽</dd>
+            </dl>
+            <a href="order.html?product=12" aria-label="Выбрать книгу «Солярис»">Выбрать</a>
+          </li>
+        </ul>
+      </section>
+      <section class="section" id="reviews">
+        <h2>Отзывы читателей</h2>
+        <div class="reviews">
+          <div id="review-list" aria-live="polite">
+            <article>
+              <h3>Вера · 5 из 5</h3>
+              <p>Нравится, что о Зоне узнаёшь из разговоров, как местный житель.</p>
+            </article>
+            <article>
+              <h3>Игорь · 4 из 5</h3>
+              <p>Короткая повесть, а над последней фразой думал ещё неделю.</p>
+            </article>
+          </div>
+          <form id="review" data-id="2">
+            <h3>Оставить отзыв</h3>
+            <label for="reader">Имя</label>
+            <input id="reader" name="reader" required maxlength="45" pattern=".*\S.*" />
+            <label for="rating">Оценка</label>
+            <select id="rating" name="rating" required>
+              <option value="">Выберите оценку</option>
+              <option value="5">5 из 5</option>
+              <option value="4">4 из 5</option>
+              <option value="3">3 из 5</option>
+              <option value="2">2 из 5</option>
+              <option value="1">1 из 5</option>
+            </select>
+            <label for="review-text">Отзыв</label>
+            <textarea id="review-text" name="review" required maxlength="800"></textarea>
+            <button class="button">Добавить отзыв</button>
+            <small>Отзывы сохраняются в этом браузере.</small>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer id="contacts">
+      <div class="bottom">
+        <strong>Полка · 2026</strong>
+        <a href="index.html#advantages">Преимущества</a>
+        <a href="index.html#faq">Частые вопросы</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="#main">Наверх ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>

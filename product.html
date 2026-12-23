@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1984 — Полка</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Перейти к содержанию</a>
+    <header>
+      <div class="site-header">
+        <a class="site-header__logo" href="index.html">
+          <svg aria-hidden="true" width="36" height="32" viewBox="0 0 36 32">
+            <path fill="currentColor" d="M1 4Q10 3 16 9V31Q10 25 1 26ZM35 4Q26 3 20 9V31Q26 25 35 26Z" />
+            <path fill="#cb5636" d="M23 1H30V16L26.5 13L23 16Z" />
+          </svg>
+          Полка
+        </a>
+
+        <button class="menu" aria-controls="navigation" aria-expanded="false" type="button">
+          Меню
+          <span aria-hidden="true">☰</span>
+        </button>
+        <nav id="navigation" class="site-nav" aria-label="Основная навигация">
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link" href="index.html">Главная</a></li>
+            <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+            <li><a class="site-nav__link" href="popular.html">Популярное</a></li>
+            <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+            <li><a class="site-nav__link" href="order.html">Заявка</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a>
+        /
+        <a href="catalog.html">Каталог</a>
+        /
+        <span aria-current="page">1984</span>
+      </nav>
+      <article class="section detail">
+        <div class="jacket classic">
+          <img
+            src="images/8.jpg"
+            srcset="images/8-small.jpg 250w, images/8.jpg 415w"
+            sizes="(min-width: 768px) 290px, 190px"
+            width="415"
+            height="587"
+            alt="Обложка книги «1984»"
+          />
+        </div>
+        <div>
+          <div class="line">
+            <a href="classic.html">Классика</a>
+            <a href="#reviews" data-rating="1" data-total="10">Отзывы</a>
+          </div>
+          <h1>1984</h1>
+          <p class="author">Джордж Оруэлл</p>
+          <p>
+            Уинстон Смит исправляет старые газеты по указанию партии, а вечерами тайком ведёт дневник. В мире,
+            где даже воспоминания можно переписать, личная запись становится поступком. Роман о языке, памяти
+            и праве на сомнение.
+          </p>
+          <p>
+            Мягкий переплёт ·
+            <strong>549 ₽</strong>
+          </p>
+          <a class="button" href="order.html?product=1">Оставить заявку</a>
+        </div>
+      </article>
+      <section class="section">
+        <h2>Характеристики и цены</h2>
+        <div class="table-wrapper">
+          <table class="product-table">
+            <caption>Сравнение книг в разделе «Классика»</caption>
+            <thead>
+              <tr>
+                <th scope="col">Книга</th>
+                <th scope="col">Первая публикация</th>
+                <th scope="col">Переплёт</th>
+                <th scope="col">Цена</th>
+                <th scope="col">Заявка</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><a href="product.html">1984</a></th>
+                <td>1949</td>
+                <td>Мягкий</td>
+                <td>549 ₽</td>
+                <td><a href="order.html?product=1" aria-label="Выбрать книгу «1984»">Выбрать</a></td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="product-6.html">Великий Гэтсби</a></th>
+                <td>1925</td>
+                <td>Твёрдый</td>
+                <td>590 ₽</td>
+                <td>
+                  <a href="order.html?product=6" aria-label="Выбрать книгу «Великий Гэтсби»">Выбрать</a>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="product-9.html">Мастер и Маргарита</a></th>
+                <td>1966</td>
+                <td>Мягкий</td>
+                <td>650 ₽</td>
+                <td>
+                  <a href="order.html?product=9" aria-label="Выбрать книгу «Мастер и Маргарита»">Выбрать</a>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="product-11.html">Гордость и предубеждение</a></th>
+                <td>1813</td>
+                <td>Твёрдый</td>
+                <td>620 ₽</td>
+                <td>
+                  <a href="order.html?product=11" aria-label="Выбрать книгу «Гордость и предубеждение»">
+                    Выбрать
+                  </a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="compare" aria-label="Сравнение книг">
+          <li>
+            <a href="product.html">1984</a>
+            <dl>
+              <dt>Первая публикация</dt>
+              <dd>1949</dd>
+              <dt>Переплёт</dt>
+              <dd>Мягкий</dd>
+              <dt>Цена</dt>
+              <dd>549 ₽</dd>
+            </dl>
+            <a href="order.html?product=1" aria-label="Выбрать книгу «1984»">Выбрать</a>
+          </li>
+          <li>
+            <a href="product-6.html">Великий Гэтсби</a>
+            <dl>
+              <dt>Первая публикация</dt>
+              <dd>1925</dd>
+              <dt>Переплёт</dt>
+              <dd>Твёрдый</dd>
+              <dt>Цена</dt>
+              <dd>590 ₽</dd>
+            </dl>
+            <a href="order.html?product=6" aria-label="Выбрать книгу «Великий Гэтсби»">Выбрать</a>
+          </li>
+          <li>
+            <a href="product-9.html">Мастер и Маргарита</a>
+            <dl>
+              <dt>Первая публикация</dt>
+              <dd>1966</dd>
+              <dt>Переплёт</dt>
+              <dd>Мягкий</dd>
+              <dt>Цена</dt>
+              <dd>650 ₽</dd>
+            </dl>
+            <a href="order.html?product=9" aria-label="Выбрать книгу «Мастер и Маргарита»">Выбрать</a>
+          </li>
+          <li>
+            <a href="product-11.html">Гордость и предубеждение</a>
+            <dl>
+              <dt>Первая публикация</dt>
+              <dd>1813</dd>
+              <dt>Переплёт</dt>
+              <dd>Твёрдый</dd>
+              <dt>Цена</dt>
+              <dd>620 ₽</dd>
+            </dl>
+            <a href="order.html?product=11" aria-label="Выбрать книгу «Гордость и предубеждение»">
+              Выбрать
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section class="section" id="reviews">
+        <h2>Отзывы читателей</h2>
+        <div class="reviews">
+          <div id="review-list" aria-live="polite">
+            <article>
+              <h3>Ольга · 5 из 5</h3>
+              <p>Больше всего запомнились главы о том, как меняется язык.</p>
+            </article>
+            <article>
+              <h3>Саша · 5 из 5</h3>
+              <p>После финала сразу вернулась к первой записи в дневнике.</p>
+            </article>
+          </div>
+          <form id="review" data-id="1">
+            <h3>Оставить отзыв</h3>
+            <label for="reader">Имя</label>
+            <input id="reader" name="reader" required maxlength="45" pattern=".*\S.*" />
+            <label for="rating">Оценка</label>
+            <select id="rating" name="rating" required>
+              <option value="">Выберите оценку</option>
+              <option value="5">5 из 5</option>
+              <option value="4">4 из 5</option>
+              <option value="3">3 из 5</option>
+              <option value="2">2 из 5</option>
+              <option value="1">1 из 5</option>
+            </select>
+            <label for="review-text">Отзыв</label>
+            <textarea id="review-text" name="review" required maxlength="800"></textarea>
+            <button class="button">Добавить отзыв</button>
+            <small>Отзывы сохраняются в этом браузере.</small>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer id="contacts">
+      <div class="bottom">
+        <strong>Полка · 2026</strong>
+        <a href="index.html#advantages">Преимущества</a>
+        <a href="index.html#faq">Частые вопросы</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="#main">Наверх ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Контакты — Полка</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Перейти к содержанию</a>
+    <header>
+      <div class="site-header">
+        <a class="site-header__logo" href="index.html">
+          <svg aria-hidden="true" width="36" height="32" viewBox="0 0 36 32">
+            <path fill="currentColor" d="M1 4Q10 3 16 9V31Q10 25 1 26ZM35 4Q26 3 20 9V31Q26 25 35 26Z" />
+            <path fill="#cb5636" d="M23 1H30V16L26.5 13L23 16Z" />
+          </svg>
+          Полка
+        </a>
+        <button class="menu" aria-controls="navigation" aria-expanded="false" type="button">
+          Меню
+          <span aria-hidden="true">☰</span>
+        </button>
+        <nav id="navigation" class="site-nav" aria-label="Основная навигация">
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link" href="index.html">Главная</a></li>
+            <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+            <li><a class="site-nav__link" href="popular.html">Популярное</a></li>
+            <li>
+              <a class="site-nav__link site-nav__link--current" aria-current="page" href="contacts.html">
+                Контакты
+              </a>
+            </li>
+            <li><a class="site-nav__link" href="order.html">Заявка</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a>
+        /
+        <span aria-current="page">Контакты</span>
+      </nav>
+      <h1>Контакты</h1>
+      <div class="contacts">
+        <section>
+          <h2>Автор магазина</h2>
+          <p>
+            Шахгелдян Давид Маратович
+            <br />
+            ЭФБО-11-25
+          </p>
+          <address>
+            <a href="https://github.com/betrayed6666">Автор проекта на GitHub</a>
+          </address>
+          <p><a href="https://github.com/betrayed6666/kr1-html-css-shop">Исходная работа ShopProject</a></p>
+          <a href="index.html#faq">Ответы на частые вопросы</a>
+        </section>
+        <section class="order-page">
+          <h2>Обратная связь</h2>
+          <form class="order-form" id="order-form" action="#" method="post" novalidate>
+            <p class="wide note">
+              Поля со звёздочкой обязательны. Это учебная форма, используйте вымышленные данные.
+            </p>
+            <input type="hidden" name="source" value="feedback" />
+
+            <div class="field">
+              <label for="order-name">Имя *</label>
+              <input
+                class="order-form__control"
+                id="order-name"
+                name="name"
+                type="text"
+                autocomplete="name"
+                placeholder="Иван"
+                minlength="2"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="order-email">Электронная почта *</label>
+              <input
+                class="order-form__control"
+                id="order-email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                placeholder="example@mail.ru"
+                required
+              />
+            </div>
+
+            <div class="field wide">
+              <label for="order-comment">Сообщение *</label>
+              <textarea
+                required
+                class="order-form__control"
+                id="order-comment"
+                name="comment"
+                rows="3"
+                maxlength="500"
+              ></textarea>
+            </div>
+            <div class="order-form__consent wide">
+              <input id="order-consent" name="consent" type="checkbox" required />
+              <label for="order-consent">Согласен на обработку данных *</label>
+            </div>
+            <button class="button" type="submit">Отправить</button>
+          </form>
+          <p class="order-form__success" id="success-message" tabindex="-1" role="status" hidden>
+            Форма заполнена верно. Это демонстрация, данные не отправлены.
+          </p>
+        </section>
+      </div>
+    </main>
+    <footer id="contacts">
+      <div class="bottom">
+        <strong>Полка · 2026</strong>
+        <a href="index.html#advantages">Преимущества</a>
+        <a href="index.html#faq">Частые вопросы</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="#main">Наверх ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
